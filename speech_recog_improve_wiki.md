@@ -1,0 +1,1 @@
+[How to include noise cancellation using pulseaudio (NOT RECOMMENDED)](http://dante.isr.tecnico.ulisboa.pt/socrob_at_home/mbot_documentation/wikis/how-to-include-noise-cancellation-using-pulseaudio)

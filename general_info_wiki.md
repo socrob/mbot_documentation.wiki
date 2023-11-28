@@ -1,0 +1,2 @@
+- ISR vat number for invoices : 509830072
+- Tiago's tasks google sheets : https://docs.google.com/spreadsheets/d/17LeBQE85SZMZvROiRrcDKp7pq---blmCpkSPbmChR-4/edit?usp=sharing

@@ -1,0 +1,1 @@
+Launch the [setup.sh](http://dante.isr.tecnico.ulisboa.pt/mkinarullathil/isr_monarch_robot/blob/kinetic/mbot_speech_recognition/vocon_speech_recognizer/common/setup/setup.sh) to complete the ASR setup in your PC. 
